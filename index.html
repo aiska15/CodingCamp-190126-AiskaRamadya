@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiska's Task Vibes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>My Daily Task ✨</h1>
+            <p>Stay productive, stay chill.</p>
+        </header>
+
+        <div class="input-card">
+            <input type="text" id="todoInput" placeholder="What's the plan?">
+            <input type="date" id="dateInput">
+            <button id="addBtn">+</button>
+        </div>
+
+        <div class="filter-row">
+            <input type="text" id="filterInput" placeholder="Search your tasks...">
+            <button id="deleteAllBtn">Delete All Task</button>
+        </div>
+
+        <div id="taskGrid" class="task-grid"></div>
+
+        <p id="noTaskMsg" class="empty-text">No Tasks found. Go take a nap! 😴</p>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
